@@ -168,7 +168,7 @@ run_cpu() {
       --algorithm "$CPU_ALGO" \
       --pool "$CPU_POOL" \
       --wallet "$CPU_PUBKEY" \
-      --password "$WORKER_NAME" \
+      --worker "$WORKER_NAME" \
       >>"$CPU_LOGFILE" 2>&1
     EXIT_CODE=$?
     set -e

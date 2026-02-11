@@ -124,7 +124,6 @@ download_if_needed "$CPU_MINER_URL" "$CPU_ARCHIVE"
 extract_clean "$CPU_ARCHIVE" "$CPU_WORKERDIR"
 
 CPU_BIN="~/work/cpu/extract/SRBMiner-Multi-3-1-1/SRBMiner-MULTI"
-chmod +x "$CPU_BIN"
 
 # =========================
 # Cleanup
